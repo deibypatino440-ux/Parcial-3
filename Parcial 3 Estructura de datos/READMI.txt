@@ -1,0 +1,73 @@
+===========================================================
+      SISTEMA DE GESTIÓN CLÍNICA - PARCIAL III
+===========================================================
+
+ESTUDIANTE: [Tu Nombre]
+ASIGNATURA: Estructuras de Datos
+DOCENTE: Ing. Julio Andrés Silva Aragón
+FECHA: 2026
+
+-----------------------------------------------------------
+1. DESCRIPCIÓN GENERAL
+-----------------------------------------------------------
+Este sistema permite la gestión integral de una clínica médica
+utilizando tres estructuras de datos fundamentales para 
+optimizar el manejo de información de médicos, pacientes y 
+diagnósticos.
+
+-----------------------------------------------------------
+2. ESTRUCTURAS DE DATOS UTILIZADAS
+-----------------------------------------------------------
+
+A. ÁRBOL BINARIO DE BÚSQUEDA (BST) - Módulo Médicos:
+   - Clase: BST_Medicos
+   - Función: Almacena la base de datos de los médicos.
+   - Ventaja: Permite realizar búsquedas rápidas por el código
+     del médico con una complejidad de O(log n), facilitando 
+     la asignación de especialistas a cada consulta.
+
+B. COLA DINÁMICA (FIFO) - Módulo Pacientes:
+   - Clase: ColaPacientes
+   - Función: Gestiona el turno de llegada de los pacientes 
+     a la sala de urgencias.
+   - Lógica: El primer paciente en ingresar es el primero en 
+     ser atendido (First In, First Out). Se utiliza una lista 
+     enlazada con punteros 'frente' y 'ultimo' para 
+     operaciones O(1).
+
+C. PILA DINÁMICA (LIFO) - Módulo Historial:
+   - Clase: PilaHistorial
+   - Función: Almacena los diagnósticos médicos de un paciente.
+   - Lógica: Muestra el historial clínico desde el evento más
+     reciente hacia el más antiguo (Last In, First Out), 
+     permitiendo al médico ver la última evolución del paciente 
+     en la cima de la pila.
+
+-----------------------------------------------------------
+3. ORGANIZACIÓN DE PAQUETES (PACKAGES)
+-----------------------------------------------------------
+El código está organizado en una arquitectura de paquetes para 
+separar las responsabilidades:
+
+- clinica.Arbol: Clases Medico, NodoMedico y BST_Medicos.
+- clinica.Cola: Clases Paciente, NodoPaciente y ColaPacientes.
+- clinica.Pila: Clases Diagnostico, NodoDiagnostico y PilaHistorial.
+- clinica.SistemaClinica: Clase Main (Punto de entrada).
+
+-----------------------------------------------------------
+4. INSTRUCCIONES DE EJECUCIÓN
+-----------------------------------------------------------
+1. Importar el proyecto en Visual Studio Code.
+2. Asegurarse de que la carpeta 'src' esté configurada como 
+   "Java Source Path".
+3. Compilar y ejecutar la clase 'Main.java' ubicada en 
+   clinica.SistemaClinica.
+4. El sistema cargará automáticamente pacientes de prueba y 
+   simulará el proceso de atención y visualización de cola.
+
+-----------------------------------------------------------
+5. REQUISITOS DEL SISTEMA
+-----------------------------------------------------------
+- Java JDK 8 o superior.
+- Extension Pack for Java (VS Code).
+===========================================================
